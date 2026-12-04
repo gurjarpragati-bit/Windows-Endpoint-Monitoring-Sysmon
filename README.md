@@ -11,6 +11,34 @@ The objective is to monitor system activities, analyze security events, investig
 - Microsoft Sysmon
 - Windows Event Viewer
 - Windows PowerShell
+  ## Project Structure
+
+```text
+Windows-Endpoint-Monitoring-Sysmon/
+│
+├── README.md
+├── sysmon-config.xml
+├── Investigation-Report.md
+│
+├── Scripts/
+│   ├── 01-Sysmon-Installation.ps1
+│   ├── 02-Sysmon-Configuration.ps1
+│   ├── 03-Process-Creation.ps1
+│   ├── 04-Network-Connection.ps1
+│   ├── 05-File-Creation.ps1
+│   ├── 06-DNS-Query.ps1
+│   └── 07-PowerShell-Investigation.ps1
+│
+└── Screenshots/
+    ├── 01-Sysmon-Installation.png
+    ├── 02-Sysmon-Configuration.png
+    ├── 03-Process-Creation-EventID1.png
+    ├── 04-Network-Connection-EventID3.png
+    ├── 05-File-Creation-EventID11.png
+    ├── 06-DNS-Query-EventID22.png
+    └── 07-Suspicious-PowerShell-Activity.png
+```
+
 
 ## Project Objectives
 - Install and configure Sysmon.
